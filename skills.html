@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills | Asmitha M</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">Asmitha<span>M</span></div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="skills.html" class="active">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="education.html">Education</a>
+    <a href="certificates.html">Certificates</a>
+  </nav>
+</header>
+
+<section class="container page">
+  <h1 class="page-title">Technical Skills</h1>
+
+  <div class="skills-grid">
+
+    <div class="skill-card">
+      <h3>HTML5</h3>
+      <div class="bar"><span data-width="90%"></span></div>
+    </div>
+
+    <div class="skill-card">
+      <h3>CSS3</h3>
+      <div class="bar"><span data-width="85%"></span></div>
+    </div>
+
+    <div class="skill-card">
+      <h3>JavaScript</h3>
+      <div class="bar"><span data-width="75%"></span></div>
+    </div>
+
+    <div class="skill-card">
+      <h3>UI / UX Design</h3>
+      <div class="bar"><span data-width="80%"></span></div>
+    </div>
+
+    <div class="skill-card">
+      <h3>Cloud Computing</h3>
+      <div class="bar"><span data-width="70%"></span></div>
+    </div>
+
+    <div class="skill-card">
+      <h3>Cybersecurity Basics</h3>
+      <div class="bar"><span data-width="65%"></span></div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+gsap.from(".skill-card", {
+  scrollTrigger: ".skills-grid",
+  y: 40,
+  opacity: 0,
+  stagger: 0.2
+});
+
+document.querySelectorAll(".bar span").forEach(bar => {
+  bar.style.width = bar.dataset.width;
+});
+</script>
+
+</body>
+</html>
