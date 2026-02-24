@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>MarketMind Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+</head>
+<body>
+
+<header>
+    <div>
+    <button onclick="toggleTheme()">🌙</button>
+    <button onclick="logout()">Logout</button>
+</div>
+
+</header>
+<div class="grid">
+
+    <div class="card">
+        <h3>Total Leads</h3>
+        <h2 id="leadCount">0</h2>
+    </div>
+
+    <div class="card">
+        <h3>Conversion Rate</h3>
+        <h2 id="conversionRate">0%</h2>
+    </div>
+
+    <div class="card">
+        <h3>Revenue Forecast</h3>
+        <h2 id="revenue">$0</h2>
+    </div>
+
+</div>
+
+<div class="grid">
+
+    <!-- Campaign Generator -->
+    <div class="card">
+        <h3>AI Campaign Generator</h3>
+        <div id="loader" class="loader" style="display:none;"></div>
+        <textarea id="campaignInput"></textarea>
+        <button type="button"onclick="generateCampaign()">Generate</button>
+
+        <button onclick="saveCampaign()">Save</button>
+
+        <div id="campaignOutput"></div>
+        
+
+    </div>
+
+    <!-- Lead Prediction -->
+    <div class="card">
+        <h3>AI Lead Prediction</h3>
+        <input type="number" id="budget" placeholder="Budget">
+        <input type="number" id="engagement" placeholder="Engagement %">
+        <button onclick="predictLead()">Predict</button>
+        <div id="leadResult"></div>
+    </div>
+
+    <!-- Dashboard Chart -->
+    <div class="card">
+        <h3>Sales Analytics</h3>
+        <canvas id="salesChart"></canvas>
+    </div>
+
+    <!-- Saved Campaigns -->
+    <div class="card">
+        <h3>Saved Campaigns</h3>
+        <ul id="savedList"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
